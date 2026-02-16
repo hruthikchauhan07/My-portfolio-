@@ -34,7 +34,7 @@ const experienceData = [
         location: "Tumkur, India",
         description: [
             "Current Semester: 8th",
-            "CGPA: 8"
+            "CGPA: 7.5"
         ]
     }
 ];
