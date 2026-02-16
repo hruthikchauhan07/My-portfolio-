@@ -81,7 +81,7 @@ const Header = () => {
         const targetPosition = element.getBoundingClientRect().top + window.scrollY;
         const startPosition = window.scrollY;
         const distance = targetPosition - startPosition;
-        const duration = 1500; // 1.5 seconds for a slower, minimalistic feel
+        const duration = 800; // 0.8s - snappier but still smooth
         let startTime = null;
 
         function animation(currentTime) {
